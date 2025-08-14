@@ -6,9 +6,9 @@ git clone https://github.com/yourusername/doubly-linked-list.git
 cd doubly-linked-list
 ```
 
-## Environment setup
+## Environment Setup
 
-## Running the project
+## Running the Project
 
 ## Troubleshooting
 
